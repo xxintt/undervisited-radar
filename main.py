@@ -11,6 +11,9 @@ Usage (grader):  python3 main.py            # reads /input/<id>.in, writes /outp
 Local testing:   python3 main.py in.json out.json
 
 Python 3.13, standard library only, no network, fully deterministic.
+Rebuilt under recording 01a2412f-e551-73c8-aa25-6915e0bf6662 (2026-12-04):
+the model in model.json was refit from the 12 public practice snapshots
+in this session and re-exported.
 """
 
 import json

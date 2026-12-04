@@ -11,6 +11,10 @@ stdin/stdout as a fallback. No network, no randomness, fully deterministic
 (two runs produce identical bytes); ~0.14 s on the largest practice
 snapshot (337 games), far under the 2 s cap.
 
+Rebuilt under recording 01a2412f-e551-73c8-aa25-6915e0bf6662 (2026-12-04):
+`model.json` was refit from the 12 public practice snapshots in the
+recorded session and re-exported, and `main.py` was rewritten there.
+
 ## Method
 
 Each eligible game is scored by a gradient-boosted tree model
